@@ -27,7 +27,7 @@ def check_hello(message):
 
 # Handles all messages for which the lambda function returns True.
 @bot.message_handler(func=check_hello)
-def handle_document(message):
+def handle_text(message):
     print("triggered")
 
 
