@@ -21,6 +21,14 @@ def send_welcome(message):
 #    bot.reply_to(message, "Welcome! I am your friendly bot. How can I assist you today?")
     bot.send_message(message.chat.id, json.dumps(message.chat.__dict__,indent=4,ensure_ascii=False))
 
+# Handles all sent documents and audio files
+@bot.message_handler(content_types=['document', 'audio'])
+def handle_docs_audio(message):
+    if message.content_type == 'document':
+        print("its a document")
+    elif message.content_type == 'audio':
+        print("its an audio file")
+
 
 if __name__ == '__main__':
     bot.infinity_polling()

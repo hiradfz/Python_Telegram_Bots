@@ -6,4 +6,5 @@ API_TOKEN = os.environ.get('API_TOKEN')  # Ensure you have set the API_TOKEN in 
 
 bot = telebot.TeleBot(API_TOKEN)
 
+
 bot.infinity_polling()
