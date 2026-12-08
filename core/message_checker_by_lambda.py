@@ -29,6 +29,5 @@ def handle_document(message):
 
 
 if __name__ == '__main__':
-    bot.infinity_polling()
     print("Bot is running...")
-    
+    bot.infinity_polling()

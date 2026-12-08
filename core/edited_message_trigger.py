@@ -22,5 +22,5 @@ def edited_message_trigger(message):
     print("triggered for edited message")
 
 if __name__ == '__main__':
-    bot.infinity_polling()
     print("Bot is running...")
+    bot.infinity_polling()

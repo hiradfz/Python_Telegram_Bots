@@ -31,6 +31,6 @@ def handle_docs_audio(message):
 
 
 if __name__ == '__main__':
-    bot.infinity_polling()
     print("Bot is running...")
+    bot.infinity_polling()
     
