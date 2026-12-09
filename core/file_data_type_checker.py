@@ -29,7 +29,7 @@ def handle_docs_audio(message):
     elif message.content_type == 'audio':
         print("its an audio file")
 
-
+#run the bot in infinty loop to listen for incoming messages and handle them accordingly
 if __name__ == '__main__':
     print("Bot is running...")
     bot.infinity_polling()
