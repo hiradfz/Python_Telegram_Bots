@@ -1,9 +1,22 @@
+#imports 
 import telebot
-import os 
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+import logging
+from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 
-API_TOKEN = os.environ.get('API_TOKEN')  # Ensure you have set the API_TOKEN in your environment variables
+#define logger and set level
+logger=telebot.logger
+telebot.logger.setLevel(logging.INFO)
 
+#load env variables
+BASE_DIR = Path(__file__).resolve().parent
+load_dotenv(dotenv_path=BASE_DIR / '.env')  
+
+#set up the bot
+API_TOKEN = os.environ.get("API_TOKEN")  # Ensure you have set the API_TOKEN in your environment variables
 bot = telebot.TeleBot(API_TOKEN)
 
 if __name__ == '__main__':
