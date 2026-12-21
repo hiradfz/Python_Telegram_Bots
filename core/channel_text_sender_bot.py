@@ -29,6 +29,6 @@ CHANNEL_ID = os.environ.get('CHANNEL_ID') # Ensure you have set the CHANNEL_ID i
 bot.send_message(CHANNEL_ID,"Your text")
 
 #run the bot
-if __name__ == '__main__':
-    print("Bot is running...")
-    bot.infinity_polling()
+#if __name__ == '__main__':
+#    print("Bot is running...")
+#    bot.infinity_polling()
